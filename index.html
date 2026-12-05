@@ -1,12 +1,11 @@
 
-
 <!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Weryfikacja Google Search Console -->
+    <!-- Google Search Console -->
     <meta name="google-site-verification" content="6O-0lJcgY6cu5o6Bm8vF1OqW5oIA9wNLfuuiOqMEtw8">
 
     <!-- Informacje o stronie -->
@@ -17,13 +16,15 @@
     <style>
         * {
             box-sizing: border-box;
+            margin: 0;
+            padding: 0;
         }
 
         body {
-            margin: 0;
             background: #0b1220;
             color: #ffffff;
             font-family: Segoe UI, Arial, sans-serif;
+            min-height: 100vh;
         }
 
         header {
@@ -70,6 +71,13 @@
             font-size: 18px;
         }
 
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
         .button {
             display: inline-block;
             background: #5865f2;
@@ -78,12 +86,17 @@
             padding: 15px 25px;
             border-radius: 12px;
             font-weight: bold;
-            margin: 7px;
             transition: 0.2s;
         }
 
         .button:hover {
             background: #7885ff;
+            transform: translateY(-2px);
+        }
+
+        .secondary {
+            background: #1b2a42;
+            border: 1px solid #354765;
         }
 
         .features {
@@ -91,7 +104,10 @@
             margin: 0 auto 90px;
             padding: 20px;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(210px, 1fr)
+            );
             gap: 18px;
         }
 
@@ -104,6 +120,11 @@
 
         .feature h2 {
             font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            font-size: 14px;
         }
 
         footer {
@@ -116,6 +137,11 @@
         @media (max-width: 600px) {
             main {
                 padding-top: 65px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                align-items: center;
             }
 
             .button {
@@ -132,6 +158,7 @@
 </header>
 
 <main>
+
     <div class="tag">YOUR SPACE ON THE WEB</div>
 
     <h1>Odkrywaj <span>więcej.</span></h1>
@@ -142,25 +169,22 @@
         w jednym miejscu.
     </p>
 
-    <!-- PRAWIDŁOWY PRZYCISK POBIERANIA -->
-    <a class="button"
-      
-<a class="button" href="https://github.com/nexora-browser-pl/NEXORA/releases/download/v1.0.0/NEXORA-Publikacja.zip">
-    POBIERZ NEXORĘ
-</a>
+    <div class="buttons">
 
-        POBIERZ NEXORĘ
-    </a>
+        <!-- BEZPOŚREDNIE POBIERANIE ZIP -->
+        <a class="button"
+           href="https://github.com/nexora-browser-pl/NEXORA/releases/download/v1.0.0/NEXORA-Publikacja.zip">
+            ⬇ POBIERZ NEXORĘ
+        </a>
 
-    <!-- LINK DO REPOZYTORIUM APLIKACJI -->
-    <a class="button"
-      
+        <!-- REPOZYTORIUM APLIKACJI -->
+        <a class="button secondary"
+           href="https://github.com/nexora-browser-pl/NEXORA">
+            NASZ PROJEKT
+        </a>
 
-<a class="button" href="https://github.com/nexora-browser-pl/NEXORA">
+    </div>
 
-
-        NASZ PROJEKT
-    </a>
 </main>
 
 <section class="features">
@@ -177,7 +201,7 @@
 
     <div class="feature">
         <h2>⭐ Zakładki</h2>
-        <p>Zapisuj ulubione strony.</p>
+        <p>Zapisuj swoje ulubione strony.</p>
     </div>
 
     <div class="feature">
